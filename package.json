@@ -81,5 +81,10 @@
     "eslint": "^9.39.5",
     "glob": "^15.0.10",
     "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "@vscode/vsce": {
+      "minimatch": "^11.0.8"
+    }
   }
 }
