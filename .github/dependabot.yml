@@ -20,6 +20,9 @@ updates:
       - dependency-name: "typescript"
         versions:
           - ">=7.0.0"
+      # Must not be newer than `engines.vscode`, or `vsce package` fails.
+      # Bump both together by hand.
+      - dependency-name: "@types/vscode"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
